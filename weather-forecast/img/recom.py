@@ -5,7 +5,7 @@ from sklearn.ensemble import RandomForestClassifier
 import plotly.express as px
 from PIL import Image
 import requests
-import time
+import time 
 
 # Page config
 st.set_page_config(page_title="🌱 Smart Crop Recommendation System", layout="wide", page_icon="🌾")
@@ -185,7 +185,8 @@ def assign_crop_simple(row):
     n, p, k = row['N'], row['P'], row['K']
     rainfall = row['rainfall']
     humidity = row['humidity']
-    temperature = row['temperature']  # Added temperature
+    temperature = row['temperature'] 
+         # Added temperature
     
     # Rice - needs high rainfall, humidity, and warm temperature
     if rainfall > 300 and humidity > 80 and n > 100 and temperature > 20:
